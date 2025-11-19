@@ -1,0 +1,5 @@
+{
+  "name": "NetLog Sentinel",
+  "description": "ระบบวิเคราะห์ Log อุปกรณ์เครือข่ายอัจฉริยะด้วย AI ช่วยระบุสาเหตุ ปัญหาพอร์ต และความเสี่ยง พร้อมสรุปผลในรูปแบบ Dashboard",
+  "requestFramePermissions": []
+}
